@@ -17857,7 +17857,7 @@
 			)
 		)
 		(property "Value" "BAV99"
-			(at 0 2.4 0)
+			(at -2.54 0.127 90)
 			(layer "F.SilkS")
 			(uuid "4efa54fd-afbb-4f09-b2d3-1d54101189c6")
 			(effects
@@ -18228,7 +18228,7 @@
 			)
 		)
 		(property "Value" "330pF"
-			(at 0 -1.778 180)
+			(at 0 -1.397 180)
 			(layer "F.SilkS")
 			(uuid "1136a073-7948-4112-b710-ef9322cc0e3d")
 			(effects
@@ -26591,7 +26591,7 @@
 			)
 		)
 		(property "Value" "BAV99"
-			(at -0.889 -2.413 0)
+			(at -2.54 -0.127 90)
 			(layer "F.SilkS")
 			(uuid "80292eb2-00cb-4855-a4c7-7a8d4d390f28")
 			(effects
