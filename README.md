@@ -60,3 +60,9 @@ If you want to view/edit KiCAD files, make sure to add the part libraries locate
 THAT Corporation
 
 Neutrik
+
+---
+
+#### Interested in supporting the development of OpenMic?
+
+[Buy me a coffee!](https://ko-fi.com/olpad)
