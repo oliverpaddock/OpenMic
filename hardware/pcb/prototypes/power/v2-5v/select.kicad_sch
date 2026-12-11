@@ -5,7 +5,8 @@
 	(uuid "d5e14f3f-3955-4d8d-982e-760a6a7877c0")
 	(paper "USLetter")
 	(title_block
-		(title "USB Power Input Selector")
+		(title "USB Power Prototype")
+		(company "OpenMic")
 	)
 	(lib_symbols
 		(symbol "Device:C_Small"

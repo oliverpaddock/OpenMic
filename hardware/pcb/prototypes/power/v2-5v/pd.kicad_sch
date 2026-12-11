@@ -5,7 +5,8 @@
 	(uuid "c2ab7184-160c-4cb7-abe8-9acbbb39dcf6")
 	(paper "USLetter")
 	(title_block
-		(title "USB PD")
+		(title "USB Power Prototype")
+		(company "OpenMic")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
