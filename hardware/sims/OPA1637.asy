@@ -5,7 +5,7 @@ WINDOW 0 8 -72 Bottom 2
 WINDOW 3 8 72 Top 2
 SYMATTR Prefix X
 SYMATTR Value OPA1637
-SYMATTR ModelFile /Users/oliver/dev/personal/openmic/simulations/models/OPA1637.lib
+SYMATTR ModelFile models/OPA1637.lib
 PIN -64 -32 LEFT 8
 PINATTR PinName IN+
 PINATTR SpiceOrder 1
